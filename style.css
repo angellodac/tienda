@@ -1,0 +1,186 @@
+@import url('https://fonts.googleapis.com/css2?family=Fjalla+One&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    
+}
+body {
+    background: url('fondo.jpg') no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.logo {
+    font-size: 2em;
+    color: white;
+    user-select: none;
+
+}
+
+.cabeza{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    padding: 20px 100px;
+    background-color: rgb(68, 68, 68);
+    justify-content: space-between;
+    align-items: center;
+    z-index: 99;
+}
+
+.navegation a {
+    position: relative;
+    font-size: 1.1em;
+    font-weight: 500;
+    margin-left: 40px;
+    gap: 14px;
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+}
+.titulo {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 50vh;
+    margin: 0;
+    text-align: center;
+}
+.titulo .letras{
+    font-size: 25px;
+    height: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30vh;
+    text-align: center;
+}
+.titulo .letras .sub{
+    font-family: 'Courier New', Courier, monospace;
+    margin-top: 30px;
+    font-size: 20px;
+}
+
+.fotos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10%;
+    gap: 20px;
+}
+
+.fotos .foto1{
+    width: 350px;
+    height: 350px;
+    max-width: 400px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+    gap: 20px;
+    border-radius: 20px;
+    box-sizing: border-box;
+    box-shadow: 0px 5px 15px;
+    cursor: pointer;
+    background: rgba(15, 25, 35, 0.65);
+    backdrop-filter: blur(8px);
+}
+.fotos .foto1 img {
+    width: 200px;
+    height: 200px;
+    border-radius: 10px;
+    margin-top: -30px;
+}
+.fotos .foto1 .h24{
+    margin-top: 2px;
+    color: white;
+
+}
+
+.fotos .foto2{
+    width: 350px;
+    height: 350px;
+    max-width: 400px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+    gap: 20px;
+    border-radius: 20px;
+    box-sizing: border-box;
+    box-shadow: 0px 5px 15px;
+    cursor: pointer;
+    background: rgba(15, 25, 35, 0.65);
+    backdrop-filter: blur(8px);
+}
+.fotos .foto2 img {
+    width: 200px;
+    height: 200px;
+    border-radius: 10px;
+    margin-top: -30px;
+}
+.fotos .foto2 .h24{
+    color: white;
+    margin-top: 2px;
+}
+
+.fotos .foto3{
+    width: 350px;
+    height: 350px;
+    max-width: 400px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+    gap: 20px;
+    border-radius: 20px;
+    box-sizing: border-box;
+    box-shadow: 0px 5px 15px;
+    cursor: pointer;
+    background: rgba(15, 25, 35, 0.65);
+    backdrop-filter: blur(8px);
+}
+.fotos .foto3 img {
+    width: 200px;
+    height: 200px;
+    border-radius: 10px;
+    margin-top: -30px;
+}
+.fotos .foto3 .h24{
+    margin-top: 2px;
+    color: white;
+}
+
+.piso{
+    background-color: rgb(36, 36, 36);
+    color: white;
+    margin-top: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.piso .info {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 11px;
+    margin-top: 10px;
+}
+.piso .redes{
+    display: flex;
+    padding: 30px 100px;
+    gap: 20px;
+    position: relative;
+}
